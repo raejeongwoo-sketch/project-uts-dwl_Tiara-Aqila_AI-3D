@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royal Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <h2>Royal Dashboard</h2>
+      <ul>
+        <li class="active">Home</li>
+        <li>Mahasiswa</li>
+        <li>Kelas</li>
+        <li>Aktifitas</li>
+        <li>Statistik</li>
+        <li>Dokumen</li>
+        <li>Pengaturan</li>
+        <li class="logout">Keluar</li>
+      </ul>
+    </nav>
+
+    <main>
+      <header class="main-header">
+        <div class="welcome">
+          <h2>Selamat Datang, TIARA AQILA<br>Kelas SI-3D</h2>
+          <p>Kamu memiliki Statistik, 3 Progres Kelas, 4 Aktifitas Selanjutnya dan 3 Lampiran Dokumen yang ada pada aplikasi ini.</p>
+        </div>
+        <div class="right-header">
+          <input type="text" placeholder="Cari Kelas, Dokumen, Aktifitas dll...">
+          <img src="wajah.jpeg" alt="Profil Mahasiswa">
+        </div>
+      </header>
+
+      <section class="dashboard">
+        <div class="chart-section">
+          <h3>Statistik Mahasiswa</h3>
+          <img src="Chart.svg" alt="Statistik Mahasiswa" class="chart-image">
+        </div>
+
+        <div class="progress-section">
+          <h3>Progres Kelas</h3>
+          <ul>
+            <li>Matakuliah A <span>75 Pendaftar</span></li>
+            <li>Matakuliah A <span>75 Pendaftar</span></li>
+            <li>Matakuliah A <span>75 Pendaftar</span></li>
+            <li>Matakuliah A <span>75 Pendaftar</span></li>
+          </ul>
+        </div>
+
+        <div class="activity-section">
+          <h3>Aktifitas Selanjutnya</h3>
+          <ul>
+            <li>Perkuliahan Daring 1 <span>Senin, 15 Januari 2025</span></li>
+            <li>Perkuliahan Daring 2 <span>Senin, 15 Februari 2025</span></li>
+            <li>Perkuliahan Daring 3 <span>Senin, 15 Maret 2025</span></li>
+            <li>Perkuliahan Daring 4 <span>Senin, 15 April 2025</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="documents">
+        <h3>Aktifitas Selanjutnya</h3>
+        <div class="doc">
+          <p><b>Lampiran Dokumen 1</b> - Matakuliah A | Tugas Bersama Perkuliahan Daring 1</p>
+          <a href="#">Lihat Dokumen</a>
+        </div>
+        <div class="doc">
+          <p><b>Lampiran Dokumen 2</b> - Matakuliah B | Tugas Bersama Perkuliahan Daring 2</p>
+          <a href="#">Lihat Dokumen</a>
+        </div>
+        <div class="doc">
+          <p><b>Lampiran Dokumen 3</b> - Matakuliah C | Tugas Bersama Perkuliahan Daring 3</p>
+          <a href="#">Lihat Dokumen</a>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
